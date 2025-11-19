@@ -1,10 +1,7 @@
 # Sistema de Envio de Pedidos - Fast Food
 
-## Integrante
-- Ana Claudia Ferreira da Silva - RA: 01241068
-
 ## Descrição do Sistema
-Este projeto consiste em um sistema de envio de pedidos de fast food, com comunicação via RabbitMQ entre duas aplicações:
+Este projeto acadêmico consiste em um sistema de envio de pedidos de fast food, com comunicação via RabbitMQ entre duas aplicações:
 
 - Produtor: desenvolvido em Java Spring Boot, com endpoint POST para enviar pedidos.  
 - Consumidor: desenvolvido em Node.js, com interface HTML/CSS para visualizar os pedidos recebidos em tempo real.  
